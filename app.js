@@ -1,3 +1,4 @@
+// Variables store information so we can use it later.
 // Exercise 1
 let myAge = "40";
 console.log(myAge);
@@ -11,6 +12,7 @@ console.log(city);
 let isStudent = true;
 console.log(isStudent);
 
+// Conditionals allow the program to make decisions. (if / else)
 // Exercise 4
 let number = -0.6;
 
@@ -29,6 +31,7 @@ if (temperature >30) {
     console.log("Normal");
 }
 
+// Loops repeat code automatically. (for)
 // Exercise 6
 
 

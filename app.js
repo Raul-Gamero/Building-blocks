@@ -45,15 +45,30 @@ for (let i = 1; i <= 3; i++) {
 
 // Functions group code so we can reuse it. (function + functionName)
 // Exercise 8
-function greet() { //Create a function called greet that prints "Hello".
+function greet() { // Create a function called greet that prints "Hello".
     console.log("Hello!");
 }
 
-greet(); //A function must be called to run.
+greet(); // A function must be called to run.
 
 
 // Exercise 9
+function greetMe(myName) { // function receives a name.
+  console.log("Have a nice day, " + myName + "!"); // function prints "Hello NAME".
+}
+
+greetMe("Svitlana"); // function called and get a name (myName)
 
 
 // Exercise 10
+// Create a function that receives a number and prints whether it is positive or negative.
 
+function xNum(number) {
+    if (number >0) {
+    console.log("Positive");
+  } else {
+    console.log("Negative");
+  }
+}
+
+xNum(0.4);

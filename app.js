@@ -33,12 +33,23 @@ if (temperature >30) {
 
 // Loops repeat code automatically. (for)
 // Exercise 6
-
+for (let i = 1; i <= 5; i++) {
+  console.log("Number" + i);
+}
 
 // Exercise 7
+let myName = "Lana";
+for (let i = 1; i <= 3; i++) {
+  console.log(myName + " " + i);
+}
 
-
+// Functions group code so we can reuse it. (function + functionName)
 // Exercise 8
+function greet() { //Create a function called greet that prints "Hello".
+    console.log("Hello!");
+}
+
+greet(); //A function must be called to run.
 
 
 // Exercise 9

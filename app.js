@@ -16,3 +16,12 @@ Change its value and print it again.
 let city = "Madrid";
 city = "Valencia";
 console.log(city);
+
+/**
+ * Exercise 3
+Create a variable called isStudent and store true or false.
+Print it.
+*/
+
+let isStudent = true;
+console.log(isStudent);

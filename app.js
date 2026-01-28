@@ -25,3 +25,17 @@ Print it.
 
 let isStudent = true;
 console.log(isStudent);
+
+/**
+ * Exercise 4
+Create a variable number.
+If it is greater than 0, print "Positive".
+Otherwise, print "Negative".
+ */
+
+let number = 2;
+if (number > 0) {
+    console.log("Positive");
+} else {
+    console.log("Negative");
+}

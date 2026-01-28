@@ -6,3 +6,13 @@ Print it to the console.
 
 let age = 42;
 console.log(age);
+
+/**
+ * Exercise 2
+Create a variable called city.
+Change its value and print it again. 
+*/
+
+let city = "Madrid";
+city = "Valencia";
+console.log(city);

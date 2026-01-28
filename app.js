@@ -71,3 +71,13 @@ Use a loop to print your name 3 times.
 for (let i = 1; i <= 3; i++) {
     console.log("Abel");
 }
+
+/**
+ * Exercise 8
+Create a function called greet that prints "Hello".
+ */
+
+function greet(){
+    console.log("Hello");
+}
+greet();

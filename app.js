@@ -62,3 +62,12 @@ Use a loop to print numbers from 1 to 5.
 for (let i = 1; i <= 5; i++) {
     console.log(i);
 }
+
+/**
+ * Exercise 7
+Use a loop to print your name 3 times.
+ */
+
+for (let i = 1; i <= 3; i++) {
+    console.log("Abel");
+}

@@ -91,3 +91,17 @@ function greetStudent(NAME) {
     console.log(`Hello ${NAME}`);
 }
 greetStudent("Jonathan");
+
+/**
+ * Exercise 10
+Create a function that receives a number and prints whether it is positive or negative.
+ */
+
+function validateScore(score) {
+    if (score > 0) {
+        console.log("Positive");
+    } else {
+        console.log("Negative");
+    }
+}
+validateScore(-1);

@@ -77,7 +77,17 @@ for (let i = 1; i <= 3; i++) {
 Create a function called greet that prints "Hello".
  */
 
-function greet(){
+function greet() {
     console.log("Hello");
 }
 greet();
+
+/**
+ * Exercise 9
+Create a function that receives a name and prints "Hello NAME".
+ */
+
+function greetStudent(NAME) {
+    console.log(`Hello ${NAME}`);
+}
+greetStudent("Jonathan");

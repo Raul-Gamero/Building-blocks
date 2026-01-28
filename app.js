@@ -39,3 +39,17 @@ if (number > 0) {
 } else {
     console.log("Negative");
 }
+
+/**
+ * Exercise 5
+Create a variable temperature.
+If it is greater than 30, print "Hot".
+Else print "Normal".
+*/
+
+let temperature = 5;
+if (temperature >= 30) {
+    console.log("Hot");
+} else {
+    console.log("Normal");
+}

@@ -53,3 +53,12 @@ if (temperature >= 30) {
 } else {
     console.log("Normal");
 }
+
+/**
+ * Exercise 6
+Use a loop to print numbers from 1 to 5.
+ */
+
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
